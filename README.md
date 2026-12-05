@@ -132,4 +132,4 @@ python tools/scripts/gen_docs.py
 - 整板为 AI 生成的首版设计，**未经人工 Layout 评审**；高速 / RF / 电源部分建议由有经验的工程师复核。
 - 默认 DRC 规则集为 `JLCPCB Capability (Two Layers Board)`，对 6 层板偏保守，通过不代表满足阻抗/EMC 要求。
 - 3D STEP 只包含已绑定 STEP 模型的元件。
-- 未附带 `LICENSE`：请按你的开源计划自行选择并补充（[AuroraOS 内核源码](https://github.com/JenTsao/AuroraOS)许可以其仓库为准）。
+- 本仓库（硬件工程、文档与工具脚本）以 **Apache-2.0** 开源，见 [`LICENSE`](LICENSE)；[AuroraOS 内核源码](https://github.com/JenTsao/AuroraOS)许可以其仓库为准。
