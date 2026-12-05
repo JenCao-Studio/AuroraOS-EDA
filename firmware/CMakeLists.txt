@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.20)
 project(auroraos_clock_stm32h743 C CXX ASM)
 
-set(AURORAOS_ROOT "J:/PROJECT/AuroraOS" CACHE PATH "Path to AuroraOS kernel source tree (git 38ae668)")
+set(AURORAOS_ROOT "J:/PROJECT/AuroraOS" CACHE PATH "Path to AuroraOS kernel source tree (git 38ae668); override with -DAURORAOS_ROOT=<path> (see docs/05)")
 
 set(CMAKE_C_STANDARD 11)
 set(CMAKE_CXX_STANDARD 17)

@@ -1,0 +1,27 @@
+# Normalize text files to LF in the repository
+* text=auto
+
+# Windows shell scripts keep CRLF
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+
+# Documentation / data text files
+*.md text
+*.json text
+*.csv text
+*.enet text
+*.ld text
+*.map text
+
+# Binary artifacts — never touch
+*.zip binary
+*.xlsx binary
+*.pdf binary
+*.epro2 binary
+*.elf binary
+*.bin binary
+*.hex binary
+*.webp binary
+*.png binary
+*.jpg binary
+*.jpeg binary
