@@ -1,0 +1,31 @@
+{
+    "target_mcu":  "STM32H743ZIT6 (LQFP-144, Cortex-M7F, FPv5, I/D-Cache, MPU)",
+    "ram_origin":  "0x20000000",
+    "flash_length":  "2MB (Internal) + 16MB QSPI W25Q128JVSIQ @ 0x90000000",
+    "flash_origin":  "0x08000000",
+    "auroraos_kernel_commit":  "38ae668",
+    "ram_length":  "128KB DTCM + 512KB AXI SRAM @ 0x24000000 + 288KB SRAM1-3 @ 0x30000000",
+    "hardware_verified":  false,
+    "built_at":  "2026-12-05T13:55:30+08:00",
+    "product":  "AuroraOS All-in-One Smart Alarm Clock V1.0 (96x96mm 6-Layer)",
+    "artifacts":  {
+                      "hex":  {
+                                  "bytes":  200601,
+                                  "file":  "auroraos_clock_stm32h743.hex"
+                              },
+                      "bin":  {
+                                  "bytes":  71296,
+                                  "file":  "auroraos_clock_stm32h743.bin"
+                              },
+                      "elf":  {
+                                  "bytes":  1416484,
+                                  "file":  "auroraos_clock_stm32h743.elf"
+                              },
+                      "map":  {
+                                  "bytes":  330552,
+                                  "file":  "auroraos_clock_stm32h743.map"
+                              }
+                  },
+    "console_uart":  "USART1 (PA9=TX, PA10=RX, AF7) @ 115200 8N1",
+    "toolchain":  "arm-none-eabi-gcc.exe (Arm GNU Toolchain 13.2.rel1 (Build arm-13.7)) 13.2.1 20231009"
+}

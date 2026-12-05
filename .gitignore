@@ -1,0 +1,12 @@
+# Build & editor temporary files
+build/
+build_*/
+*.tmp
+*.bak
+*.log
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+.vscode/
+.idea/
