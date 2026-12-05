@@ -1,6 +1,6 @@
 # auroraos-all — AuroraOS 全功能方形闹钟伪装板（96 × 96 mm · 6 层）
 
-> 把 **AuroraOS** 的全部硬件能力（**除健康/心率**）塞进一块 **≤100 mm 的方形"闹钟"伪装板**：`STM32H743ZIT6` + `ESP32-S3-N16R8`（Wi-Fi / BLE / 云端 AI 通道）+ `CC1101` Sub-GHz + `PN5321` NFC + `LAN8720A` 100M 以太网 + `OV2640` 摄像头 + 3.5" 屏，全部**芯片级板载直焊**。
+> 把 **[AuroraOS](https://github.com/JenTsao/AuroraOS)** 的全部硬件能力（**除健康/心率**）塞进一块 **≤100 mm 的方形"闹钟"伪装板**：`STM32H743ZIT6` + `ESP32-S3-N16R8`（Wi-Fi / BLE / 云端 AI 通道）+ `CC1101` Sub-GHz + `PN5321` NFC + `LAN8720A` 100M 以太网 + `OV2640` 摄像头 + 3.5" 屏，全部**芯片级板载直焊**。
 > 本工程的 **原理图、6 层 PCB 的元件摆放与走线** 由 AI Agent 通过嘉立创 EDA 专业版 CLI（`lceda-pro invoke`）驱动 EDA API 自动完成，脚本全部开源在 [`tools/`](tools/)。
 
 [![PCB DRC](https://img.shields.io/badge/PCB_DRC-0_Errors_/_0_Ratlines-brightgreen.svg)](#4-验证状态)
@@ -132,4 +132,4 @@ python tools/scripts/gen_docs.py
 - 整板为 AI 生成的首版设计，**未经人工 Layout 评审**；高速 / RF / 电源部分建议由有经验的工程师复核。
 - 默认 DRC 规则集为 `JLCPCB Capability (Two Layers Board)`，对 6 层板偏保守，通过不代表满足阻抗/EMC 要求。
 - 3D STEP 只包含已绑定 STEP 模型的元件。
-- 未附带 `LICENSE`：请按你的开源计划自行选择并补充（AuroraOS 内核源码许可以其仓库为准）。
+- 未附带 `LICENSE`：请按你的开源计划自行选择并补充（[AuroraOS 内核源码](https://github.com/JenTsao/AuroraOS)许可以其仓库为准）。
